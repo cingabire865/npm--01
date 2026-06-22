@@ -4,7 +4,7 @@
  * Imports from api.js and render.js; never builds DOM directly.
  */
 
-import { fetchManyCities, fetchCityDetail } from './app.js';
+import { fetchManyCities, fetchCityDetail } from './api.js';
 import { renderGrid, renderDetail, showState } from './render.js';
 
 /* ── Default cities loaded on start ─────────────────────────── */
